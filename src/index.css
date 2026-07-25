@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.machined-edge {
+  box-shadow: inset 0 1px 0 0 rgba(255,255,255,0.1), 0 4px 6px -1px rgba(0,0,0,0.2);
+}
+
+.machined-edge-light {
+  box-shadow: inset 0 1px 0 0 rgba(255,255,255,0.8), 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.industrial-gradient {
+  background: linear-gradient(135deg, #131b2e 0%, #000000 100%);
+}
+
+.industrial-gradient-light {
+  background: linear-gradient(180deg, #f7f9fb 0%, #eceef0 100%);
+}
+
+.safety-orange-glow {
+  box-shadow: 0 0 15px rgba(252, 222, 181, 0.2);
+}
+
+.pressed-state:active {
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.2);
+  transform: translateY(1px);
+}
